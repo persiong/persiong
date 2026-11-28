@@ -1,26 +1,46 @@
 <h1 align="center">Persiong</h1>
-<p align="center"><strong>C# · .NET · Unity</strong></p>
+<p align="center">C# Developer · .NET · Unity</p>
+<p align="center"><strong><a href="#achievements">PROD Hackathon Winner 2026</a></strong></p>
 
-I build 2D games in Unity and explore application development with .NET. I enjoy turning gameplay ideas into systems for progression, player feedback, and menus.
+---
 
-## Achievement
+<h2 align="center">About me</h2>
+<p align="center">I build 2D games in Unity and explore full-stack development with .NET.</p>
 
-### 🏆 PROD Hackathon Winner 2026
+<h3 align="center">Tech stack</h3>
+<p align="center"><img src="design/tech-stack.png" width="208" alt="C#, .NET, Unity, and Git"></p>
 
-**Novosibirsk, Russia** · Hackathon of the International Olympiad in Industrial Software Development (PROD)
+---
 
-<a href="achievements/prod-hackathon-2026.pdf"><img src="achievements/prod-hackathon-2026-preview.png" width="180" alt="Preview of the 2026 PROD Hackathon winner’s diploma"></a>
+<h2 align="center">Achievements</h2>
+<p align="center"><a href="achievements/prod-hackathon-2026.pdf"><img src="design/prod-winner.png" width="760" alt="PROD 2026 Hackathon Winner · International Industrial Software Development Olympiad · Novosibirsk · Open the winner’s diploma PDF"></a></p>
 
-[View the original winner’s diploma (PDF)](achievements/prod-hackathon-2026.pdf)
+<details>
+<summary>Preview the winner’s diploma</summary>
 
-## Selected projects
+<p align="center"><a href="achievements/prod-hackathon-2026.pdf"><img src="achievements/prod-hackathon-2026-preview.png" width="180" alt="Preview of the 2026 PROD Hackathon winner’s diploma"></a></p>
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **Snow Surfers** | 2D snowboarding game with eight levels, coin pickups, and a character shop. | C#, Unity |
-| [CyberShield](https://github.com/persiong/ai-cybersecurity-bot) | Educational chatbot and quiz about computer viruses and prevention. | JavaScript, Node.js, SQLite |
-| [Chemistry Project](https://github.com/persiong/chemistry-project) | Chemistry web project. | HTML |
+[Open the original diploma (PDF)](achievements/prod-hackathon-2026.pdf)
 
-## Tools
+</details>
 
-**Game development:** C# and Unity · **Currently exploring:** .NET application development · **Version control:** Git and GitHub
+---
+
+<h2 align="center">Featured projects</h2>
+<table>
+<tr>
+<td width="760">
+<strong>Snow Surfers</strong><br>
+A 2D snowboarding game with eight levels, coin pickups, and a character shop.<br>
+<sub>● C# · Unity</sub>
+</td>
+</tr>
+</table>
+
+<details>
+<summary>More projects</summary>
+
+- [CyberShield](https://github.com/persiong/ai-cybersecurity-bot) — an educational chatbot and quiz about computer viruses and prevention. JavaScript, Node.js, and SQLite.
+- [Chemistry Project](https://github.com/persiong/chemistry-project) — an HTML chemistry web project.
+
+</details>
